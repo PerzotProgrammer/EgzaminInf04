@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="desktopowa/desktopowa.csproj" />
+  <Project Path="konsolowa/konsolowa.csproj" />
+  <Project Path="testy/testy.csproj" />
+</Solution>
